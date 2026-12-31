@@ -4,7 +4,7 @@
 
 Product designer since 2017. I help shape the decisions behind what gets built and why, across travel, e-commerce, banking and energy, with teams at Eurostar, Booking.com, Expedia, Lloyds and Shell.
 
-I came to design from front-end, and building is still how I think best. These days I prototype in code and use AI agents as my engineering team.
+I came to design from front-end, and building is still how I think best. These days, I prototype in code and use AI agents to explore and validate product ideas.
 
 ### What I'm working on
 
