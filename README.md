@@ -14,8 +14,8 @@ I came to design from front-end, and building is still how I think best. These d
 
 ### How I work
 
-**Design:** product strategy, user research, interaction design, design systems<br>
-**Build:** HTML, CSS, JavaScript, Astro, AI prototyping<br>
+**Design:** product strategy, discovery, interaction design, design systems<br>
+**Build:** rapid prototyping, front-end development, AI-assisted development<br>
 **Tools:** Figma, Claude Code, Codex, GitHub, Vercel
 
 Most of my recent code lives in private repositories, so my portfolio is the best place to see the work.
